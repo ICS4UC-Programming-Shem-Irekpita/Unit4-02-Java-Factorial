@@ -1,0 +1,12 @@
+0! = 1
+1! = 1
+5! = 120
+6! = 720
+10! = 3628800
+20! = 2432902008176640000
+Invalid input
+Invalid input
+Invalid input
+Invalid input
+Invalid input
+Invalid input
